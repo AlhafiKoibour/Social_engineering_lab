@@ -45,7 +45,7 @@ La démarche repose sur :
 
 ## Auteur
 
-**Alhafi Koïbour**  
+**Alhafi Koïbour**
 Ingénieur junior en cybersécurité
 
 - Portfolio : https://alhafikoibour.com
